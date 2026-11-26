@@ -36,3 +36,7 @@ The shared [Village Network event protocol](https://github.com/pjm4github/villag
 No content is assumed cleared for reuse; no platform approval or partnership is assumed; and no autonomous publishing is authorised without policy, testing, and a named accountable human.
 
 See [AGENTS.md](AGENTS.md) for contribution rules and [Village Network](https://github.com/pjm4github/village-network) for the parent strategy, governance framework, and protocol.
+
+## Original starter package
+
+The [original founding package](starter/2026-11-26/README.md) preserves its broadcast illustration, proposed product experience, specialist agent community and implementation sequence. Its AWS Lightsail, Docker, TTS, FFmpeg and YouTube streaming choices are unvalidated options for a future prototype. Current editorial and governance rules remain in the root and docs.
