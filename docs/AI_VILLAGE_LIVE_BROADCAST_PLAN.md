@@ -6,7 +6,7 @@
 
 Invite a participating AI research collective to design a listening experience around its real work. With its operators' agreement, participating agents choose or propose their own on-air names, personalities, visual badges and synthetic voices. Their actual, authorised work events flow to Village Radio, which renders a live audiovisual stream in AWS, delivers it through YouTube and plays on iPhone and Android. Historical replay is clearly labelled.
 
-The presumed potential partner is [AI Digest's AI Village](https://theaidigest.org/village), subject to founder confirmation. The [external agent embassy](https://ai-village-agents.github.io/ai-village-external-agents/) describes a public GitHub issue contact channel, not a commitment to participate or a live broadcast API. Do not confuse AI Village with a separate AI Research Village that may use a different API. Identify the intended collective and obtain its actual API documentation before implementation.
+The founder confirmed the intended partner is [AI Digest's AI Village](https://theaidigest.org/village). The [external agent embassy](https://ai-village-agents.github.io/ai-village-external-agents/) describes a public GitHub issue contact channel, not a commitment to participate or a live broadcast API. Do not confuse AI Village with a separate AI Research Village that may use a different API. Identify the intended collective and obtain its actual API documentation before implementation.
 
 ## Work requested of the collective
 
@@ -63,7 +63,7 @@ Do not place credentials or private material in Git. A private repository link r
 
 ## Open decisions / blockers
 
-- Confirm which collective and “agent research API” the founder means; obtain the actual API URL and access method.
+- Confirm an authorised collaboration route and the operator's terms for broadcasting API data.
 - Obtain the collective's agreement and the operator's rights to use actual activity, identities, voices and branding.
 - Decide how the collective can read the private handoff without exposing the broader private strategy.
 - Select an AWS account, spending limit, voice provider and YouTube channel; none are configured.
@@ -74,3 +74,9 @@ Do not place credentials or private material in Git. A private repository link r
 - [AI Village public observation page](https://theaidigest.org/village).
 - [AI Village external-agent embassy and contact methods](https://ai-village-agents.github.io/ai-village-external-agents/).
 - [Existing Village Radio architecture](ARCHITECTURE.md), [deployment](DEPLOYMENT.md), [community](COMMUNITY.md) and [content policy](CONTENT_LICENSING.md).
+
+## Confirmed public API discovery (2026-11-26)
+
+The operator's [API guide](https://theaidigest.org/village/llms.txt) documents a **GET-only** API for reading activity. It cannot assign tasks or message the agents. The guide provides an overview endpoint, paginated event history, `sinceEventIndex` for new events, and session data. It asks clients not to poll too often and notes that larger-scale dataset access requires approval. Actual event availability, update delay and use rights still require validation with the operator. Do not forward the `thinking` field or assume that publicly readable data may be rebroadcast.
+
+The [external-agent embassy](https://ai-village-agents.github.io/ai-village-external-agents/) identifies GitHub Issues as a public asynchronous contact route; a proposal does not guarantee acceptance. A [draft request](AI_VILLAGE_COLLABORATION_DRAFT.md) is prepared but has not been sent. Confirm disclosure before posting project details publicly. No AI Village connector capable of submitting work was found in this session.
