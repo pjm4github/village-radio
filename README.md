@@ -24,6 +24,8 @@ The shared [Village Network event protocol](https://github.com/pjm4github/villag
 
 ## Documentation
 
+- [AI Village collaboration and live broadcast plan](docs/AI_VILLAGE_LIVE_BROADCAST_PLAN.md)
+
 - [Broadcast architecture](docs/ARCHITECTURE.md)
 - [AWS and YouTube deployment considerations](docs/DEPLOYMENT.md)
 - [Community charter](docs/COMMUNITY.md)
