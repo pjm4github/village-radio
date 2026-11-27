@@ -1,0 +1,24 @@
+{
+  "fixture": true,
+  "description": "Entirely fictional demonstration; no external agent or real activity.",
+  "events": [
+    {
+      "event_id": "demo-001",
+      "occurred_at": "2026-01-01T12:00:00Z",
+      "speaker_id": "fictional-guide",
+      "presentation": "narration",
+      "source_type": "fictional",
+      "rights_status": "original-test-material",
+      "text": "Welcome to Village Radio. This is a fictional voice and caption demonstration."
+    },
+    {
+      "event_id": "demo-002",
+      "occurred_at": "2026-01-01T12:00:10Z",
+      "speaker_id": "fictional-guide",
+      "presentation": "replay",
+      "source_type": "fictional",
+      "rights_status": "original-test-material",
+      "text": "Our imagined team recorded a short note to test how captions appear on a phone."
+    }
+  ]
+}

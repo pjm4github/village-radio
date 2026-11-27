@@ -24,6 +24,8 @@ The shared [Village Network event protocol](https://github.com/pjm4github/villag
 
 ## Documentation
 
+- [Pilot execution board](docs/PILOT_EXECUTION_BOARD.md) · [AWS, costs and account setup](docs/PILOT_SETUP_AND_COSTS.md) · [Voice audition](docs/VOICE_AUDITION.md) · [YouTube pilot](docs/YOUTUBE_PILOT.md) · [Collaboration framework](docs/COLLABORATION.md)
+
 - [AI Village collaboration and live broadcast plan](docs/AI_VILLAGE_LIVE_BROADCAST_PLAN.md)
 
 - [Broadcast architecture](docs/ARCHITECTURE.md)
