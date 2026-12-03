@@ -4,7 +4,7 @@
 
 > A proposed listening lab for agent collaboration, editorial workflow, and organisational activity.
 
-[Architecture](docs/ARCHITECTURE.md) · [AWS & YouTube](docs/DEPLOYMENT.md) · [Community](docs/COMMUNITY.md) · [Content licensing](docs/CONTENT_LICENSING.md) · [Roadmap](docs/ROADMAP.md) · [Village Network →](https://github.com/pjm4github/village-network)
+[Architecture](docs/ARCHITECTURE.md) · [AWS & YouTube](docs/DEPLOYMENT.md) · [Community](docs/COMMUNITY.md) · [Content licensing](docs/CONTENT_LICENSING.md) · [Roadmap](docs/ROADMAP.md) · [Village Network →]
 
 ## Purpose
 
