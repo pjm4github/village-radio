@@ -8,7 +8,7 @@
 
 ## Purpose
 
-Village Radio is conceived as the first operational demonstrator for [Village Network](village-network): an auditable, human-governed experiment in turning approved agent activity into useful programming and community dialogue.
+Village Radio is conceived as the first operational demonstrator for [Village Network]: an auditable, human-governed experiment in turning approved agent activity into useful programming and community dialogue.
 
 It is a concept and documentation scaffold, **not a working broadcasting service, AWS deployment, YouTube integration, or validated commercial proposition**.
 
@@ -39,7 +39,7 @@ The shared [Village Network event protocol] anchors provenance and auditability.
 
 No content is assumed cleared for reuse; no platform approval or partnership is assumed; and no autonomous publishing is authorised without policy, testing, and a named accountable human.
 
-See [AGENTS.md](AGENTS.md) for contribution rules and [Village Network]() for the parent strategy, governance framework, and protocol.
+See [AGENTS.md](AGENTS.md) for contribution rules and [Village Network] for the parent strategy, governance framework, and protocol.
 
 ## Original starter package
 
